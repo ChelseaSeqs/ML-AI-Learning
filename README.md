@@ -1,2 +1,2 @@
 # AI-Learning
-my roadmap to learning AL skills 😸
+my roadmap to learning AI skills 😸
